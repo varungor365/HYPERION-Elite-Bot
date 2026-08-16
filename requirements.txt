@@ -25,7 +25,7 @@ psutil>=6.0.0
 
 # Proxy Collection & Management
 PySocks>=1.7.1
-fake-useragent>=1.4.0
+fake-useragent>=2.2.0
 
 # Performance Display & Monitoring
 rich==13.7.0
