@@ -21,7 +21,7 @@ aiofiles>=23.2.0
 tenacity>=5.1.5
 
 # System Performance Monitoring (Essential for 100% utilization)
-psutil>=6.0.0
+psutil>=7.2.2
 
 # Proxy Collection & Management
 PySocks>=1.7.1
