@@ -3,7 +3,7 @@
 # Maximum Speed Configuration - Only Essential Dependencies
 
 # Core Telegram Bot Framework  
-python-telegram-bot==22.5
+python-telegram-bot==22.8
 
 # MEGA API Integration (Ultra Optimized)
 mega.py>=1.0.8
